@@ -2,7 +2,8 @@
 
 Predicting loan creditworthiness using a three-model comparison pipeline built in Alteryx Designer.
 
----
+---<img width="1901" height="1001" alt="workflow_full_redacted" src="https://github.com/user-attachments/assets/92e1391a-2a92-47d3-98c3-02a483a1453a" />
+
 
 ## Business Problem
 
